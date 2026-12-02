@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vukela26.github.io/ajs-dental/sitemap.xml
